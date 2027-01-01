@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nicole Mumo | Developer</title><meta name="description" content="Full-stack, AI/ML and cloud projects by Nicole Mumo, Nairobi."><style>
+:root{--bg:#fff7fb;--card:#fff;--ink:#2b1630;--soft:#6d5a72;--pink:#d6246e;--line:#f3d3e4}
+@media(prefers-color-scheme:dark){:root{--bg:#180d1c;--card:#241429;--ink:#fbeef6;--soft:#c3adc8;--pink:#ff6fb0;--line:#3d2544}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,'Segoe UI',Arial,sans-serif}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}a{color:var(--pink)}
+nav{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;padding:18px 0}nav a{text-decoration:none;font-weight:600;margin-right:16px}
+header{padding:56px 0 40px}h1{font-size:clamp(40px,8vw,72px);line-height:1.05;margin:0 0 12px}h1 span{color:var(--pink)}
+h2{font-size:28px;margin:48px 0 18px}p{margin:0 0 12px}.lead{font-size:19px;color:var(--soft);max-width:620px}
+.btn{display:inline-block;padding:11px 22px;border-radius:99px;background:var(--pink);color:var(--bg);text-decoration:none;font-weight:700;margin:10px 10px 0 0;border:2px solid var(--pink)}
+.btn.ghost{background:none;color:var(--pink)}
+.tabs button{font:inherit;font-weight:600;padding:6px 16px;margin:0 6px 8px 0;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--pink);color:var(--bg);border-color:var(--pink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}.card:hover{border-color:var(--pink)}
+.card .i{font-size:30px}.card h3{margin:6px 0}.card p{color:var(--soft)}.card small{color:var(--pink);font-weight:600}
+footer{border-top:1px solid var(--line);margin-top:56px;padding:28px 0 44px;color:var(--soft)}
+</style></head><body><div class="wrap">
+<nav><b>Nicole Mumo</b><div><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#about">About</a><a href="#contact">Contact</a></div></nav>
+<header><h1>I build apps for <span>real local needs.</span></h1>
+<p class="lead">Computer Science student at Strathmore University in Nairobi, working across full-stack, AI/ML, and cloud and security.</p>
+<a class="btn" href="#projects">See my work</a><a class="btn ghost" href="https://github.com/NicoleMumo">GitHub</a></header>
+<h2 id="projects">Projects</h2><div class="tabs"><button data-f="all" aria-pressed="true">All</button><button data-f="web" aria-pressed="false">Web</button><button data-f="ai" aria-pressed="false">AI</button><button data-f="cloud" aria-pressed="false">Cloud</button><button data-f="security" aria-pressed="false">Security</button><button data-f="mobile" aria-pressed="false">Mobile</button><button data-f="iot" aria-pressed="false">IoT</button></div><div class="grid" style="margin-top:8px"><article class="card" data-tags="web cloud"><div class="i" aria-hidden="true">🌽</div><h3>Farm Direct</h3><p>A marketplace that connects farmers directly to consumers, with separate portals for farmers, buyers and admins, Pesapal checkout and a matching Android app. Moved from Render to an Azure Ubuntu server I set up over SSH.</p><small>React · Node.js · PostgreSQL · Kotlin · Azure</small></article><article class="card" data-tags="ai"><div class="i" aria-hidden="true">🤖</div><h3>Sales Onboarding Assistant</h3><p>An AI assistant that guides sales agents through customer onboarding. To keep client data safe, it predicts from events around the input, not the data entered.</p><small>Python · Transformers · GitHub Actions</small></article><article class="card" data-tags="ai"><div class="i" aria-hidden="true">📈</div><h3>Machine Learning Projects</h3><p>Decision tree and LSTM models, plus gradient descent from scratch, covering data cleaning through to evaluation with Top-1, Top-3 and F1.</p><small>Python · scikit-learn · NumPy · Pandas</small></article><article class="card" data-tags="security cloud"><div class="i" aria-hidden="true">🛡️</div><h3>Wazuh Security Lab</h3><p>A Wazuh server with a working security dashboard and a monitored Linux endpoint for vulnerability assessment, demonstrated live.</p><small>Wazuh · Ubuntu · VirtualBox</small></article><article class="card" data-tags="web"><div class="i" aria-hidden="true">🏠</div><h3>Real Estate Management</h3><p>Property listing and booking with M-Pesa STK Push (sandbox), email notifications, support tickets and secure uploads.</p><small>PHP · MySQL · M-Pesa</small></article><article class="card" data-tags="web"><div class="i" aria-hidden="true">🧰</div><h3>Kazi Road</h3><p>A prototype marketplace connecting clients to local service providers, designed in Figma.</p><small>Next.js · TypeScript · Tailwind</small></article><article class="card" data-tags="iot"><div class="i" aria-hidden="true">🌱</div><h3>Smart Farming IoT</h3><p>A sensor-based system that helps decide when to irrigate.</p><small>ESP32 · MQTT · PHP</small></article><article class="card" data-tags="web"><div class="i" aria-hidden="true">🎬</div><h3>Mini Cinema</h3><p>Watch YouTube in sync with friends. Redeploys on every push.</p><small>JavaScript · Firebase · GitHub Pages</small></article><article class="card" data-tags="mobile"><div class="i" aria-hidden="true">📱</div><h3>Android Apps</h3><p>A social feed with JUnit and Espresso tests, and a real-time Firebase app.</p><small>Kotlin · Jetpack Compose · Firebase</small></article></div>
+<h2 id="skills">Skills</h2><div class="grid"><div class="card"><h3>Full-stack</h3><p>JavaScript, TypeScript, React, Next.js, Node.js, Tailwind CSS, PHP, SQL, REST APIs</p></div><div class="card"><h3>AI and ML</h3><p>Python, Transformers, TensorFlow, scikit-learn, Pandas, NumPy, Matplotlib</p></div><div class="card"><h3>Cloud and DevOps</h3><p>AWS, Azure, Render, Docker, GitHub Actions, Linux</p></div><div class="card"><h3>Security</h3><p>Secure authentication, input validation, least privilege, secrets management, Wazuh</p></div><div class="card"><h3>Mobile and IoT</h3><p>Kotlin, Jetpack Compose, Firebase, ESP32, MQTT</p></div><div class="card"><h3>Networking</h3><p>Switch and router troubleshooting, cabling, SSH</p></div></div>
+<h2 id="about">About</h2><div class="card">
+<p>All coursework completed for a BSc in Informatics and Computer Science, graduating in 2027.</p>
+<p><b>ICT Attachment, Kenya Bureau of Standards</b> (Jan to Mar 2026): IT support, user setup, and fixing network faults in switches, routers and cabling.</p>
+<p><b>Training badges:</b> AWS Academy Cloud Foundations, and Microservices and CI/CD Pipeline Builder (2026).</p></div>
+<footer id="contact"><h2 style="margin-top:0;color:var(--ink)">Let's talk</h2>
+<p><a href="mailto:nicolemumo3@gmail.com">nicolemumo3@gmail.com</a> · <a href="https://github.com/NicoleMumo">github.com/NicoleMumo</a></p></footer>
+</div><script>
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('.tabs button').forEach(o=>o.setAttribute('aria-pressed',o===b));
+  document.querySelectorAll('[data-tags]').forEach(c=>c.hidden=b.dataset.f!=='all'&&!c.dataset.tags.split(' ').includes(b.dataset.f));
+});
+</script></body></html>
