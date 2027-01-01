@@ -2,56 +2,32 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Nicole Mumo | Portfolio</title><meta name="description" content="Portfolio of Nicole Mumo, developer in Nairobi."><style>
 *{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;background:linear-gradient(160deg,#6f9fdd,#a9c8f0);color:#14336b;font:16px/1.6 'Segoe UI',system-ui,Arial,sans-serif;padding:18px}
-main{max-width:1040px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:18px}
-section{background:#e8f1fd;border-radius:10px;padding:28px;position:relative;overflow:hidden;box-shadow:0 10px 24px #1b3f7a33}
-section::before,section::after{content:"";position:absolute;width:150px;height:90px;background:#b7d1f3;border-radius:46% 54% 60% 40%/55% 45% 55% 45%;z-index:0}
-section::before{top:-45px;right:-35px}section::after{bottom:-50px;left:-40px;background:#8fb4e8}
-section>*{position:relative;z-index:1}.wide{grid-column:1/-1}
-h2{margin:0 0 14px;font-size:26px;font-weight:800;color:#0f2c66}h2:after{content:" ✦";color:#5b8fd6}
-a{color:#1d4fa8}p{margin:0 0 10px}
-.cover{text-align:center;padding:26px 20px 30px}.top{display:flex;justify-content:space-between;font-weight:700;font-size:14px;text-align:left}
-h1{font-size:clamp(58px,14vw,150px);line-height:1;margin:18px 0 0;font-weight:900;letter-spacing:-.045em;color:#0f2c66}
-.name{font-family:'Segoe Script','Brush Script MT',cursive;font-size:clamp(28px,6vw,56px);color:#fff;text-shadow:0 2px 8px #0f2c66,0 0 3px #0f2c66;margin:-.45em 0 20px;position:relative}
-.links{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 22px;font-size:14px}.links a{text-decoration:none;font-weight:600}
-.about{display:flex;gap:18px;align-items:center;flex-wrap:wrap}.about div:first-child{flex:1;min-width:220px}
-.face{width:150px;height:190px;border-radius:80px 80px 14px 14px;background:#b7d1f3;border:5px solid #fff;display:grid;place-items:center;font-size:52px;font-weight:900}
-.script{font-family:'Segoe Script',cursive;font-size:18px}
-.chips{display:flex;flex-wrap:wrap;gap:8px}.chips span{background:#fff;border-radius:99px;padding:5px 14px;font-weight:600;font-size:14px}
-.motto{margin-top:18px;font-weight:900;font-size:24px;line-height:1.2;text-align:right}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
-.card{background:#fff;border-radius:12px;padding:16px;text-decoration:none;color:#14336b;display:block}.card:hover{outline:3px solid #5b8fd6}
-.thumb{background:#fff;border:2px solid #d5e4f8;border-radius:8px;text-align:center;padding:10px}.thumb img{display:block;margin:auto}.card h3{margin:10px 0 4px;font-size:17px}.card p{font-size:14px}.card small{font-weight:700;color:#1d4fa8}
-.job{border-left:3px solid #5b8fd6;padding-left:14px;margin-bottom:14px}.job b{display:block}
-.four{display:grid;grid-template-columns:1fr 1fr;gap:10px}.four div{background:#fff;border-radius:12px;padding:12px;text-align:center;font-size:13px;line-height:1.4}.four i{display:block;font-size:26px;font-style:normal}
-.work h2{font-size:clamp(34px,6vw,56px);line-height:1.1}.work h2:after{content:""}
-@media(max-width:760px){body{padding:10px}main{grid-template-columns:1fr;gap:12px}section{padding:22px}}
-
-/* vibrant colours */
-body{background:linear-gradient(160deg,#0047ff,#00b7ff 45%,#8a3dff) fixed;color:#0b1f66}
-section{background:#f3f8ff;box-shadow:0 12px 30px #00145c55}
-section::before{background:#ff3da5}section::after{background:#00d4ff}
-h1{background:linear-gradient(90deg,#0038ff,#8a2bff,#ff2e97);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.08em}
-.name{text-shadow:0 2px 10px #0b1f66,0 0 4px #0b1f66,0 0 2px #0b1f66}
-h2{color:#0038ff}h2:after{color:#ff2e97}
-.chips span{color:#fff;background:#0057ff}.chips span:nth-child(4n+2){background:#e6127d}.chips span:nth-child(4n+3){background:#7a22e8}.chips span:nth-child(4n){background:#007a8c}
-.face{background:linear-gradient(160deg,#00d4ff,#8a3dff,#ff3da5);color:#fff}
-.card{box-shadow:0 6px 16px #0b1f6622}.card:hover{outline-color:#ff2e97;transform:translateY(-3px)}
-.thumb{border:0}.thumb img{mix-blend-mode:multiply}
-.card:nth-child(1) .thumb{background:#ffd60a}.card:nth-child(2) .thumb{background:#5cf25c}.card:nth-child(3) .thumb{background:#36e4ff}
-.card:nth-child(4) .thumb{background:#ff8ac6}.card:nth-child(5) .thumb{background:#c49bff}.card:nth-child(6) .thumb{background:#ffa53d}
-.card small,a{color:#0047ff}.job{border-color:#ff2e97}
-.four div{color:#fff;background:#0057ff}.four div:nth-child(2){background:#e6127d}.four div:nth-child(3){background:#7a22e8}.four div:nth-child(4){background:#007a8c}
-.work{background:linear-gradient(120deg,#0038ff,#8a2bff,#e6127d);color:#fff}.work h2,.work a{color:#fff}
+body{margin:0;background:#fff;color:#111;font:17px/1.55 'Segoe UI',system-ui,Arial,sans-serif}
+main{display:block}section{padding:48px max(22px,calc((100% - 960px)/2))}
+a{color:#1438ff}p{margin:0 0 10px;max-width:620px}
+.cover{background:#1438ff;color:#fff;padding-top:24px;padding-bottom:36px}
+.top{display:flex;justify-content:space-between;font-size:14px}
+h1{font-size:clamp(60px,15vw,170px);line-height:1;margin:40px 0 0;letter-spacing:-.05em;color:#fff}
+.name{font:clamp(28px,5vw,46px) 'Segoe Script',cursive;color:#ffe500;margin:18px 0 26px}
+.links{display:flex;flex-wrap:wrap;gap:8px 26px;font-size:15px}.cover a,.work a{color:#fff}
+h2{font-size:32px;margin:0 0 18px;letter-spacing:-.02em}
+.face{display:none}
+.chips{display:flex;flex-wrap:wrap;max-width:700px;gap:0 8px}.chips span:not(:last-child):after{content:" /";color:#1438ff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:36px 24px}
+.card{display:block;text-decoration:none;color:#111}.card h3{margin:12px 0 2px;font-size:19px}.card p{font-size:15px}.card small{color:#1438ff;text-decoration:underline}
+.thumb{background:#ffe500;text-align:center;padding:16px}.thumb img{display:block;margin:auto;mix-blend-mode:multiply;filter:grayscale(1) contrast(1.4)}
+.card:hover h3{color:#1438ff}
+.job{margin-bottom:18px}.job b{display:block}
+.work{background:#111;color:#fff}
 </style></head><body><main>
-<section class="wide cover"><div class="top"><span>Developer</span><span>2027 Portfolio →</span></div>
-<h1>portfolio</h1><div class="name">Nicole Mumo ♡</div><div class="links"><a href="mailto:nicolemumo3@gmail.com">nicolemumo3@gmail.com</a><a href="https://github.com/NicoleMumo">github.com/NicoleMumo</a><span>Nairobi, Kenya</span></div></section>
-<section><h2>About Me</h2><div class="about"><div><p>Hi, I'm Nicole, a Computer Science student at Strathmore University, graduating in 2027. I build apps for real local needs, from farm marketplaces to AI assistants.</p></div><div class="face" aria-hidden="true">NM</div></div></section>
-<section><h2>My Skills</h2><div class="chips"><span>Python</span><span>JavaScript</span><span>TypeScript</span><span>React</span><span>Next.js</span><span>Node.js</span><span>PHP</span><span>SQL</span><span>Kotlin</span><span>Firebase</span><span>scikit-learn</span><span>TensorFlow</span><span>AWS</span><span>Azure</span><span>Docker</span><span>GitHub Actions</span><span>Linux</span><span>Wazuh</span><span>Figma</span></div></section>
-<section class="wide"><h2>My Projects</h2><div class="grid"><a class="card" href="https://github.com/NicoleMumo/SALES-ONBOARDING-GUIDANCE-SYSTEM-AI-"><div class="thumb"><img src="icons/checklist.png" alt="" width="130" height="130"></div><h3>Sales Onboarding AI</h3><p>Guides sales agents step by step, predicting from events around the input so client data stays safe.</p><small>View code →</small></a><a class="card" href="https://github.com/NicoleMumo/FARM-DIRECT-MOBILE-APP"><div class="thumb"><img src="icons/maize.png" alt="" width="130" height="130"></div><h3>Farm Direct</h3><p>Connects farmers directly to consumers: web portals, Pesapal checkout and an Android app.</p><small>View code →</small></a><a class="card" href="https://github.com/NicoleMumo/AGRICULTURE-IOT-PROJECT"><div class="thumb"><img src="icons/plant.png" alt="" width="130" height="130"></div><h3>Smart Farming IoT</h3><p>Sensor-based system that helps decide when to irrigate.</p><small>View code →</small></a><a class="card" href="https://github.com/NicoleMumo/Real-Estate-Management-System"><div class="thumb"><img src="icons/house.png" alt="" width="130" height="130"></div><h3>Real Estate System</h3><p>Property booking with M-Pesa STK Push (sandbox), email alerts and support tickets.</p><small>View code →</small></a><a class="card" href="https://github.com/NicoleMumo/mini-cinema-169979"><div class="thumb"><img src="icons/clapper.png" alt="" width="130" height="130"></div><h3>Mini Cinema</h3><p>Watch YouTube in sync with friends.</p><small>View code →</small></a><a class="card" href="https://github.com/NicoleMumo/KAZI-ROAD-SERVICE-MARKETPLACE"><div class="thumb"><img src="icons/toolbox.png" alt="" width="130" height="130"></div><h3>Kazi Road</h3><p>Prototype marketplace connecting clients to local service providers.</p><small>View code →</small></a></div></section>
+<section class="wide cover"><div class="top"><span>Developer</span><span>2027</span></div>
+<h1>portfolio</h1><div class="name">Nicole Mumo</div><div class="links"><a href="mailto:nicolemumo3@gmail.com">nicolemumo3@gmail.com</a><a href="https://github.com/NicoleMumo">github.com/NicoleMumo</a><span>Nairobi, Kenya</span></div></section>
+<section><h2>About</h2><div class="about"><div><p>Hi, I'm Nicole, a Computer Science student at Strathmore University, graduating in 2027. I build apps for real local needs, from farm marketplaces to AI assistants.</p></div><div class="face" aria-hidden="true">NM</div></div></section>
+<section><h2>Skills</h2><div class="chips"><span>Python</span><span>JavaScript</span><span>TypeScript</span><span>React</span><span>Next.js</span><span>Node.js</span><span>PHP</span><span>SQL</span><span>Kotlin</span><span>Firebase</span><span>scikit-learn</span><span>TensorFlow</span><span>AWS</span><span>Azure</span><span>Docker</span><span>GitHub Actions</span><span>Linux</span><span>Wazuh</span><span>Figma</span></div></section>
+<section class="wide"><h2>Projects</h2><div class="grid"><a class="card" href="https://github.com/NicoleMumo/SALES-ONBOARDING-GUIDANCE-SYSTEM-AI-"><div class="thumb"><img src="icons/checklist.png" alt="" width="130" height="130"></div><h3>Sales Onboarding AI</h3><p>Guides sales agents step by step, predicting from events around the input so client data stays safe.</p><small>View code →</small></a><a class="card" href="https://github.com/NicoleMumo/FARM-DIRECT-MOBILE-APP"><div class="thumb"><img src="icons/maize.png" alt="" width="130" height="130"></div><h3>Farm Direct</h3><p>Connects farmers directly to consumers: web portals, Pesapal checkout and an Android app.</p><small>View code →</small></a><a class="card" href="https://github.com/NicoleMumo/AGRICULTURE-IOT-PROJECT"><div class="thumb"><img src="icons/plant.png" alt="" width="130" height="130"></div><h3>Smart Farming IoT</h3><p>Sensor-based system that helps decide when to irrigate.</p><small>View code →</small></a><a class="card" href="https://github.com/NicoleMumo/Real-Estate-Management-System"><div class="thumb"><img src="icons/house.png" alt="" width="130" height="130"></div><h3>Real Estate System</h3><p>Property booking with M-Pesa STK Push (sandbox), email alerts and support tickets.</p><small>View code →</small></a><a class="card" href="https://github.com/NicoleMumo/mini-cinema-169979"><div class="thumb"><img src="icons/clapper.png" alt="" width="130" height="130"></div><h3>Mini Cinema</h3><p>Watch YouTube in sync with friends.</p><small>View code →</small></a><a class="card" href="https://github.com/NicoleMumo/KAZI-ROAD-SERVICE-MARKETPLACE"><div class="thumb"><img src="icons/toolbox.png" alt="" width="130" height="130"></div><h3>Kazi Road</h3><p>Prototype marketplace connecting clients to local service providers.</p><small>View code →</small></a></div></section>
 <section><h2>Experience</h2><div class="job"><b>ICT Attachment · Kenya Bureau of Standards</b>Jan to Mar 2026<br>IT support, user setup, and fixing network faults in switches, routers and cabling.</div>
 <div class="job"><b>Training badges · AWS Academy</b>2026<br>Cloud Foundations, and Microservices and CI/CD Pipeline Builder.</div>
 <div class="job"><b>Security lab · Wazuh</b>2026<br>Set up a server and dashboard, and monitored a Linux endpoint.</div></section>
-<section><h2>Services</h2><div class="four"><div><b>Web Development</b><br>Full-stack sites with payments</div><div><b>Mobile Apps</b><br>Android with Kotlin</div><div><b>AI / ML</b><br>Models and assistants</div><div><b>Cloud & Security</b><br>Deployment, CI/CD, secure basics</div></div></section>
-<section class="wide work"><h2>Let's Work<br>Together!</h2><div class="links" style="justify-content:flex-start"><a href="mailto:nicolemumo3@gmail.com">nicolemumo3@gmail.com</a><a href="https://github.com/NicoleMumo">github.com/NicoleMumo</a></div><p class="script" style="margin-top:16px">Thank you for visiting ♡</p></section>
+
+<section class="wide work"><h2>Contact</h2><div class="links"><a href="mailto:nicolemumo3@gmail.com">nicolemumo3@gmail.com</a><a href="https://github.com/NicoleMumo">github.com/NicoleMumo</a></div></section>
 </main></body></html>
