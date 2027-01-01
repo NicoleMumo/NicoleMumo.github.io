@@ -1,37 +1,40 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Nicole Mumo | Developer</title><meta name="description" content="Full-stack, AI/ML and cloud projects by Nicole Mumo, Nairobi."><style>
-:root{--bg:#fff7fb;--card:#fff;--ink:#2b1630;--soft:#6d5a72;--pink:#d6246e;--line:#f3d3e4}
-@media(prefers-color-scheme:dark){:root{--bg:#180d1c;--card:#241429;--ink:#fbeef6;--soft:#c3adc8;--pink:#ff6fb0;--line:#3d2544}}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,'Segoe UI',Arial,sans-serif}
-.wrap{max-width:1000px;margin:0 auto;padding:0 20px}a{color:var(--pink)}
-nav{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;padding:18px 0}nav a{text-decoration:none;font-weight:600;margin-right:16px}
-header{padding:56px 0 40px}h1{font-size:clamp(40px,8vw,72px);line-height:1.05;margin:0 0 12px}h1 span{color:var(--pink)}
-h2{font-size:28px;margin:48px 0 18px}p{margin:0 0 12px}.lead{font-size:19px;color:var(--soft);max-width:620px}
-.btn{display:inline-block;padding:11px 22px;border-radius:99px;background:var(--pink);color:var(--bg);text-decoration:none;font-weight:700;margin:10px 10px 0 0;border:2px solid var(--pink)}
-.btn.ghost{background:none;color:var(--pink)}
-.tabs button{font:inherit;font-weight:600;padding:6px 16px;margin:0 6px 8px 0;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
-.tabs button[aria-pressed=true]{background:var(--pink);color:var(--bg);border-color:var(--pink)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}.card:hover{border-color:var(--pink)}
-.card .i{font-size:30px}.card h3{margin:6px 0}.card p{color:var(--soft)}.card small{color:var(--pink);font-weight:600}
-footer{border-top:1px solid var(--line);margin-top:56px;padding:28px 0 44px;color:var(--soft)}
-</style></head><body><div class="wrap">
-<nav><b>Nicole Mumo</b><div><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#about">About</a><a href="#contact">Contact</a></div></nav>
-<header><h1>I build apps for <span>real local needs.</span></h1>
-<p class="lead">Computer Science student at Strathmore University in Nairobi, working across full-stack, AI/ML, and cloud and security.</p>
-<a class="btn" href="#projects">See my work</a><a class="btn ghost" href="https://github.com/NicoleMumo">GitHub</a></header>
-<h2 id="projects">Projects</h2><div class="tabs"><button data-f="all" aria-pressed="true">All</button><button data-f="web" aria-pressed="false">Web</button><button data-f="ai" aria-pressed="false">AI</button><button data-f="cloud" aria-pressed="false">Cloud</button><button data-f="security" aria-pressed="false">Security</button><button data-f="mobile" aria-pressed="false">Mobile</button><button data-f="iot" aria-pressed="false">IoT</button></div><div class="grid" style="margin-top:8px"><article class="card" data-tags="web cloud"><div class="i" aria-hidden="true">🌽</div><h3>Farm Direct</h3><p>A marketplace that connects farmers directly to consumers, with separate portals for farmers, buyers and admins, Pesapal checkout and a matching Android app. Moved from Render to an Azure Ubuntu server I set up over SSH.</p><small>React · Node.js · PostgreSQL · Kotlin · Azure</small></article><article class="card" data-tags="ai"><div class="i" aria-hidden="true">🤖</div><h3>Sales Onboarding Assistant</h3><p>An AI assistant that guides sales agents through customer onboarding. To keep client data safe, it predicts from events around the input, not the data entered.</p><small>Python · Transformers · GitHub Actions</small></article><article class="card" data-tags="ai"><div class="i" aria-hidden="true">📈</div><h3>Machine Learning Projects</h3><p>Decision tree and LSTM models, plus gradient descent from scratch, covering data cleaning through to evaluation with Top-1, Top-3 and F1.</p><small>Python · scikit-learn · NumPy · Pandas</small></article><article class="card" data-tags="security cloud"><div class="i" aria-hidden="true">🛡️</div><h3>Wazuh Security Lab</h3><p>A Wazuh server with a working security dashboard and a monitored Linux endpoint for vulnerability assessment, demonstrated live.</p><small>Wazuh · Ubuntu · VirtualBox</small></article><article class="card" data-tags="web"><div class="i" aria-hidden="true">🏠</div><h3>Real Estate Management</h3><p>Property listing and booking with M-Pesa STK Push (sandbox), email notifications, support tickets and secure uploads.</p><small>PHP · MySQL · M-Pesa</small></article><article class="card" data-tags="web"><div class="i" aria-hidden="true">🧰</div><h3>Kazi Road</h3><p>A prototype marketplace connecting clients to local service providers, designed in Figma.</p><small>Next.js · TypeScript · Tailwind</small></article><article class="card" data-tags="iot"><div class="i" aria-hidden="true">🌱</div><h3>Smart Farming IoT</h3><p>A sensor-based system that helps decide when to irrigate.</p><small>ESP32 · MQTT · PHP</small></article><article class="card" data-tags="web"><div class="i" aria-hidden="true">🎬</div><h3>Mini Cinema</h3><p>Watch YouTube in sync with friends. Redeploys on every push.</p><small>JavaScript · Firebase · GitHub Pages</small></article><article class="card" data-tags="mobile"><div class="i" aria-hidden="true">📱</div><h3>Android Apps</h3><p>A social feed with JUnit and Espresso tests, and a real-time Firebase app.</p><small>Kotlin · Jetpack Compose · Firebase</small></article></div>
-<h2 id="skills">Skills</h2><div class="grid"><div class="card"><h3>Full-stack</h3><p>JavaScript, TypeScript, React, Next.js, Node.js, Tailwind CSS, PHP, SQL, REST APIs</p></div><div class="card"><h3>AI and ML</h3><p>Python, Transformers, TensorFlow, scikit-learn, Pandas, NumPy, Matplotlib</p></div><div class="card"><h3>Cloud and DevOps</h3><p>AWS, Azure, Render, Docker, GitHub Actions, Linux</p></div><div class="card"><h3>Security</h3><p>Secure authentication, input validation, least privilege, secrets management, Wazuh</p></div><div class="card"><h3>Mobile and IoT</h3><p>Kotlin, Jetpack Compose, Firebase, ESP32, MQTT</p></div><div class="card"><h3>Networking</h3><p>Switch and router troubleshooting, cabling, SSH</p></div></div>
-<h2 id="about">About</h2><div class="card">
-<p>All coursework completed for a BSc in Informatics and Computer Science, graduating in 2027.</p>
-<p><b>ICT Attachment, Kenya Bureau of Standards</b> (Jan to Mar 2026): IT support, user setup, and fixing network faults in switches, routers and cabling.</p>
-<p><b>Training badges:</b> AWS Academy Cloud Foundations, and Microservices and CI/CD Pipeline Builder (2026).</p></div>
-<footer id="contact"><h2 style="margin-top:0;color:var(--ink)">Let's talk</h2>
-<p><a href="mailto:nicolemumo3@gmail.com">nicolemumo3@gmail.com</a> · <a href="https://github.com/NicoleMumo">github.com/NicoleMumo</a></p></footer>
-</div><script>
-document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{
-  document.querySelectorAll('.tabs button').forEach(o=>o.setAttribute('aria-pressed',o===b));
-  document.querySelectorAll('[data-tags]').forEach(c=>c.hidden=b.dataset.f!=='all'&&!c.dataset.tags.split(' ').includes(b.dataset.f));
-});
-</script></body></html>
+<title>Nicole Mumo | Portfolio</title><meta name="description" content="Portfolio of Nicole Mumo, developer in Nairobi."><style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:linear-gradient(160deg,#6f9fdd,#a9c8f0);color:#14336b;font:16px/1.6 'Segoe UI',system-ui,Arial,sans-serif;padding:18px}
+main{max-width:1040px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+section{background:#e8f1fd;border-radius:10px;padding:28px;position:relative;overflow:hidden;box-shadow:0 10px 24px #1b3f7a33}
+section::before,section::after{content:"";position:absolute;width:150px;height:90px;background:#b7d1f3;border-radius:46% 54% 60% 40%/55% 45% 55% 45%;z-index:0}
+section::before{top:-45px;right:-35px}section::after{bottom:-50px;left:-40px;background:#8fb4e8}
+section>*{position:relative;z-index:1}.wide{grid-column:1/-1}
+h2{margin:0 0 14px;font-size:26px;font-weight:800;color:#0f2c66}h2:after{content:" ✦";color:#5b8fd6}
+a{color:#1d4fa8}p{margin:0 0 10px}
+.cover{text-align:center;padding:26px 20px 30px}.top{display:flex;justify-content:space-between;font-weight:700;font-size:14px;text-align:left}
+h1{font-size:clamp(58px,14vw,150px);line-height:1;margin:18px 0 0;font-weight:900;letter-spacing:-.045em;color:#0f2c66}
+.name{font-family:'Segoe Script','Brush Script MT',cursive;font-size:clamp(28px,6vw,56px);color:#fff;text-shadow:0 2px 8px #0f2c66,0 0 3px #0f2c66;margin:-.45em 0 20px;position:relative}
+.links{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 22px;font-size:14px}.links a{text-decoration:none;font-weight:600}
+.about{display:flex;gap:18px;align-items:center;flex-wrap:wrap}.about div:first-child{flex:1;min-width:220px}
+.face{width:150px;height:190px;border-radius:80px 80px 14px 14px;background:#b7d1f3;border:5px solid #fff;display:grid;place-items:center;font-size:52px;font-weight:900}
+.script{font-family:'Segoe Script',cursive;font-size:18px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips span{background:#fff;border-radius:99px;padding:5px 14px;font-weight:600;font-size:14px}
+.motto{margin-top:18px;font-weight:900;font-size:24px;line-height:1.2;text-align:right}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.card{background:#fff;border-radius:12px;padding:16px;text-decoration:none;color:#14336b;display:block}.card:hover{outline:3px solid #5b8fd6}
+.thumb{background:linear-gradient(135deg,#1d4fa8,#8fb4e8);border-radius:8px;font-size:44px;text-align:center;padding:20px}.card h3{margin:10px 0 4px;font-size:17px}.card p{font-size:14px}.card small{font-weight:700;color:#1d4fa8}
+.job{border-left:3px solid #5b8fd6;padding-left:14px;margin-bottom:14px}.job b{display:block}
+.four{display:grid;grid-template-columns:1fr 1fr;gap:10px}.four div{background:#fff;border-radius:12px;padding:12px;text-align:center;font-size:13px;line-height:1.4}.four i{display:block;font-size:26px;font-style:normal}
+.work h2{font-size:clamp(34px,6vw,56px);line-height:1.1}.work h2:after{content:""}
+@media(max-width:760px){body{padding:10px}main{grid-template-columns:1fr;gap:12px}section{padding:22px}}
+</style></head><body><main>
+<section class="wide cover"><div class="top"><span>Developer</span><span>2027 Portfolio →</span></div>
+<h1>portfolio</h1><div class="name">Nicole Mumo ♡</div><div class="links"><a href="mailto:nicolemumo3@gmail.com">✉ nicolemumo3@gmail.com</a><a href="https://github.com/NicoleMumo">⌘ github.com/NicoleMumo</a><span>📍 Nairobi, Kenya</span></div></section>
+<section><h2>About Me</h2><div class="about"><div><p>Hi, I'm Nicole, a Computer Science student at Strathmore University, graduating in 2027. I build apps for real local needs, from farm marketplaces to AI assistants.</p><p class="script">Let's build something useful!</p></div><div class="face" aria-hidden="true">NM</div></div></section>
+<section><h2>My Skills</h2><div class="chips"><span>Python</span><span>JavaScript</span><span>TypeScript</span><span>React</span><span>Next.js</span><span>Node.js</span><span>PHP</span><span>SQL</span><span>Kotlin</span><span>Firebase</span><span>scikit-learn</span><span>TensorFlow</span><span>AWS</span><span>Azure</span><span>Docker</span><span>GitHub Actions</span><span>Linux</span><span>Wazuh</span><span>Figma</span></div><div class="motto">Build<br>Secure<br>Ship</div></section>
+<section class="wide"><h2>My Projects</h2><div class="grid"><a class="card" href="https://github.com/NicoleMumo/FARM-DIRECT-MOBILE-APP"><div class="thumb" aria-hidden="true">🌽</div><h3>Farm Direct</h3><p>Connects farmers directly to consumers: web portals, Pesapal checkout and an Android app.</p><small>View code →</small></a><a class="card" href="https://github.com/NicoleMumo/SALES-ONBOARDING-GUIDANCE-SYSTEM-AI-"><div class="thumb" aria-hidden="true">🤖</div><h3>Sales Onboarding AI</h3><p>Guides sales agents step by step, predicting from events around the input so client data stays safe.</p><small>View code →</small></a><a class="card" href="https://github.com/NicoleMumo/Real-Estate-Management-System"><div class="thumb" aria-hidden="true">🏠</div><h3>Real Estate System</h3><p>Property booking with M-Pesa STK Push (sandbox), email alerts and support tickets.</p><small>View code →</small></a><a class="card" href="https://github.com/NicoleMumo/KAZI-ROAD-SERVICE-MARKETPLACE"><div class="thumb" aria-hidden="true">🧰</div><h3>Kazi Road</h3><p>Prototype marketplace connecting clients to local service providers.</p><small>View code →</small></a><a class="card" href="https://github.com/NicoleMumo/AGRICULTURE-IOT-PROJECT"><div class="thumb" aria-hidden="true">🌱</div><h3>Smart Farming IoT</h3><p>Sensor-based system that helps decide when to irrigate.</p><small>View code →</small></a><a class="card" href="https://github.com/NicoleMumo/mini-cinema-169979"><div class="thumb" aria-hidden="true">🎬</div><h3>Mini Cinema</h3><p>Watch YouTube in sync with friends.</p><small>View code →</small></a></div></section>
+<section><h2>Experience</h2><div class="job"><b>ICT Attachment · Kenya Bureau of Standards</b>Jan to Mar 2026<br>IT support, user setup, and fixing network faults in switches, routers and cabling.</div>
+<div class="job"><b>Training badges · AWS Academy</b>2026<br>Cloud Foundations, and Microservices and CI/CD Pipeline Builder.</div>
+<div class="job"><b>Security lab · Wazuh</b>2026<br>Set up a server and dashboard, and monitored a Linux endpoint.</div></section>
+<section><h2>Services</h2><div class="four"><div><i aria-hidden="true">🌐</i><b>Web Development</b><br>Full-stack sites with payments</div><div><i aria-hidden="true">📱</i><b>Mobile Apps</b><br>Android with Kotlin</div><div><i aria-hidden="true">🧠</i><b>AI / ML</b><br>Models and assistants</div><div><i aria-hidden="true">☁️</i><b>Cloud & Security</b><br>Deployment, CI/CD, secure basics</div></div></section>
+<section class="wide work"><h2>Let's Work<br>Together!</h2><div class="links" style="justify-content:flex-start"><a href="mailto:nicolemumo3@gmail.com">✉ nicolemumo3@gmail.com</a><a href="https://github.com/NicoleMumo">⌘ github.com/NicoleMumo</a></div><p class="script" style="margin-top:16px">Thank you for visiting ♡</p></section>
+</main></body></html>
